@@ -90,8 +90,11 @@ Severity is based on impact, affected users, whether a core task is blocked, ava
 
 ## Outcome
 
-The project contains a working four-page coaching institute website, a 3-browser-engine × 3-viewport test matrix, 20 test cases, Playwright automated checks, three documented baseline defects and corresponding fixes, and a Lighthouse comparison template. Complete the real browser runs, capture screenshots and enter measured scores before final submission.
+The project contains a working four-page coaching institute website, a 3-browser-engine × 3-viewport test matrix, 20 test cases, Playwright automated checks, three documented baseline
+defects and corresponding fixes, and a Lighthouse comparison template. Complete the real browser runs, capture screenshots and enter measured scores before final submission.
 
-## GitHub submission
+<img width="1361" height="646" alt="image" src="https://github.com/user-attachments/assets/fe241d9a-bfbd-4502-98fc-1f6e14c6afd7" />
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/00802c15-d537-4739-9be8-4e2d69f280f6" />
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/36feb709-b96c-4b3d-9352-55849062f2a0" />
 
-Create a **public** GitHub repository, push this folder (excluding `node_modules/` and generated test output), then paste the repository URL into LISA for Case Study No. 23.
+
