@@ -1,0 +1,7 @@
+/* Intentionally flawed baseline for defect reproduction only. */
+body{margin:8px;font-family:Georgia,serif;color:#17233b}
+*{box-sizing:content-box}
+table{width:100%;min-width:980px;border-collapse:collapse}
+th,td{padding:18px;border:1px solid #ddd;white-space:nowrap}
+input,select,textarea{font-family:Arial,sans-serif;padding:5px}
+a:focus{outline:none}

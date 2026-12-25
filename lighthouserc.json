@@ -1,0 +1,11 @@
+{
+  "ci": {
+    "collect": {
+      "url": ["http://127.0.0.1:5173/"],
+      "numberOfRuns": 3,
+      "settings": { "preset": "desktop" }
+    },
+    "assert": { "assertions": { "categories:performance": "warn", "categories:accessibility": "warn", "categories:best-practices": "warn", "categories:seo": "warn" } },
+    "upload": { "target": "filesystem", "outputDir": ".lighthouseci" }
+  }
+}

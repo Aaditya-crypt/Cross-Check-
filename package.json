@@ -1,0 +1,17 @@
+{
+  "name": "crosscheck-coaching-institute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cross-browser testing case study for a coaching institute website",
+  "scripts": {
+    "start": "http-server . -p 5173 -c-1",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "lighthouse": "lhci autorun"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@lhci/cli": "^0.15.1",
+    "http-server": "^14.1.1"
+  }
+}
